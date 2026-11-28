@@ -1,0 +1,162 @@
+{
+  "id": "1576339923760586853",
+  "name": "Fully Binary-Encoded Main Storage",
+  "code": "ES005",
+  "reservedCodes": [
+    "ES005"
+  ],
+  "pastPostThreadIds": [
+    "1576343830142386286"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "889382211902648341",
+      "username": "goifld",
+      "displayName": "NatsuKa_OvO",
+      "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+    }
+  ],
+  "endorsers": [],
+  "tags": [
+    {
+      "id": "1325878187607195729",
+      "name": "Functional"
+    }
+  ],
+  "images": [
+    {
+      "id": "1576339924997902447",
+      "name": "1.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576339924997902447/1.png?ex=6b0c9075&is=6b0b3ef5&hm=8a3ede73faf0314ed867d1d1b0443055141fbe57013839dc48e2c08aeaabe3d5&",
+      "timestamp": 1795899124804,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "displayName": "NatsuKa_OvO",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 290393,
+      "canDownload": true,
+      "width": 1200,
+      "height": 793,
+      "path": "images/1.png",
+      "hash": "7e04505e5efd82494fb106802724011fb6fc0b62c042f36e9bd485708a8c0e17",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1576339923760586853/1576340498342477854/1576339924997902447-1.png?ex=6b0c90fd&is=6b0b3f7d&hm=17e24400cc8bc0404ed3e56473460825771028d951704507ae62427f3df50b7e&"
+    },
+    {
+      "id": "1576340769369890988",
+      "name": "2.png",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576340769369890988/2.png?ex=6b0c913e&is=6b0b3fbe&hm=2cadaa185b4f212895305ce55c17a954c49afe3583d443f7f9b98151f9972327&",
+      "timestamp": 1795899324729,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "image/png",
+      "canDownload": true,
+      "width": 1200,
+      "height": 586,
+      "size": 164629,
+      "path": "images/2.png",
+      "hash": "0b9dd3d958ba0cb71c425e3c27e3ab7578e4250b3eb526e209b6b25106066ec7",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1576339923760586853/1576340800474980542/1576340769369890988-2.png?ex=6b0c9145&is=6b0b3fc5&hm=e705213dcd1b42e0c44766981eb60f77561ce699f6603f9c1cb428ecfca7a499&"
+    },
+    {
+      "id": "1576340979101868274",
+      "name": "3.png",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576340979101868274/3.png?ex=6b0c9170&is=6b0b3ff0&hm=6a08af91ff926915f4b672be9a260e21d689f36d7a3a9c40d43e425ffffa8934&",
+      "timestamp": 1795899373961,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "image/png",
+      "canDownload": true,
+      "width": 1200,
+      "height": 996,
+      "size": 256627,
+      "path": "images/3.png",
+      "hash": "152e86ba531ba891d05b5751fdbcbe3ab240d0a5f5b8b3970238396f46b00b67",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1576339923760586853/1576341014971547778/1576340979101868274-3.png?ex=6b0c9178&is=6b0b3ff8&hm=3fe3ed993bd51db58f68f43da6d32856877b4a5177564d6b3cfb0044bf518ecd&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1576341218433179726",
+      "name": "ES005_16x40bps_v2.2.76.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576341218433179726/16x40bps_v2.2.76.litematic?ex=6b0c91a9&is=6b0b4029&hm=00f65ca90f0cd23cb87bd227f4ced10d0d17ff7e11aaec95d30cfb0e57378c24&",
+      "timestamp": 1795899432370,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "unknown",
+      "canDownload": true,
+      "hash": "ede9b2f70f0af09cca29b4fc693775a022bcaa97b1db30d9e1c40c275385854f",
+      "path": "attachments/ES005_16x40bps_v2.2.76.litematic",
+      "size": 600212,
+      "litematic": {
+        "size": "464x67x208",
+        "version": "1.21.11"
+      }
+    }
+  ],
+  "records": {
+    "description": "A fully binary-encoded main storage system integrated with End logistics and intended to be built on the End's obsidian platform.",
+    "features": [
+      "Chunk loading uses the Note Block Chunkloading rule from Carpet AMS Addition.",
+      "The encoding hall uses a 40bps comparator-readout binary encoding matrix hall with Individual Palla Logic.",
+      "The Ultimate Unstackable Sorter has a binary-encoded UI and uses Allays to sort Sulfur Cube Bucket.",
+      "Remote bulk storage has binary encoding and grouped input functionality.",
+      "For the MIS section, MBS sorts pure boxes into their corresponding unloading slices. Pure boxes from the box splitter pass through the MBS, which diverts a large volume of MIS item boxes to relieve pressure on the encoder.Unloading uses fully hopper-locked 2wt hopperspeed unloaders, with a 4D aligner for an effect similar to parallel unloading.",
+      "The splitter uses 77's 8x splitter.",
+      "Two partial-box TEMPs store the remote bulk and matrix hall separately: a Hyperthreaded Whitelister Temp v2 for 256 remote-bulk types and a 1040 partial-box Temp for 1008 matrix-hall types.",
+      "Both TEMPs output through a parallel-to-serial TEMP buffer for the 4D aligner and share one 3wt 4x Hopper Speed Pair Merger Array.",
+      "All critical movable parts are connected to panel indicator lights and have pause levers operable directly from the panel. The UI design is inspired by RedWave's Main Storage."
+    ],
+    "considerations": [
+      "The actual parallel-unloading effect from the 4D aligner is not significant because of the speed limit of the splitter producing pure boxes.",
+      "This Main Storage is my first practice project learning binary-encoded storage tech. It has quite a few obvious downsides, particularly regarding its rather clunky wiring and water stream designs. The logic handling is similarly conservative: standard splitters generate a massive volume of partial boxes, which can cause the bulk TEMP buffer to overflow.",
+      "To prevent shulker boxes from timing out and despawning, I implemented a failsafe logic: the system halts the splitter if any of the three buffers (the two TEMPs or the encoder) approach overflow, and resumes only after they got fully clear. While this sacrifices significant sorting speed, I found no better solution short of swapping to a more ideal splitter or a faster TEMP, so I opted for this conservative approach.",
+      "The design goals were to minimize the use of hopper minecart-based components and to keep both dynamic and static mspt as low as possible, ensuring proper functionality even on laggy servers. I believe this was achieved successfully.",
+      "Static Entity Count: 18 (9 minecarts + 9 Allays; excluding item frames). Note: If you don't need to sort sulfur cube bucket, you can remove the Allays and carts, reducing the static entity count to 0.Static Lag: 0.17 mspt @ 13900HK ES @ 5.3GHz.Dynamic lag is hard to measure and depends on how users utilize the system. However, in my singleplayer world（End void）, it did not exceed 7mspt.",
+      "Unlocked Hoppers: 752, accounting for 7.1% of the entire system."
+    ],
+    "notes": "- The system underwent two HC8 item tests prior to release, with no further bugs founded. If you encounter any issues during your testing, please report them to me, and I will address them when I have time.\n- Except for the bulk item section, the wiring, water streams, processing logic and many other components were all completed by me and maohanhan0. Much appreciate to maohanhan0 for his help in refining the design of this main storage.",
+    "compatibility": "- Item Layout: 1.26.4 (Encoder Chests filling completed in version 1.21.11).The encoder and matrix hall have reserved slots for 1.26.4 items and signs.Encoder filling utilizes the STX script by commandleo.\nCredits(in no particular order)\nSlimeblock based Hopperspeed IsBox + 3 Way Box Fill Level Sorter: Hluanlaio_O\nSlimeless Hopperspeed IsBox + 3 Way Box Fill Level Sorter: 77777777777777777777\nHopperspeed IsBox Sorter: bigwer\nCompact Analog Clock: rainyt\nSplitter: 77777777777777777777\nEncoder: basil\nThread Preprocessing: caviar486\nUnstackable Item Sorter: commandleo\nUnstackable Item Encoder: basil\nAllay Based Sulfer Cube Bucker Sorter: hoiilc\n8gt MBS & 1wt 16gt MBS & 2wt 16gt MBS: 77777777777777777777\nHyperthreaded Whitelister Temp v2: TisUnfortunate Lukeem\n1040 Temp: Vincent 77777777777777777777\n3wt 4x Hopper Speed Pair Merger Array: 77777777777777777777 vincent in wreg\n40bps comparator readouts binary encoding matrix hall with individual Palla Logic: OBI\nBinary Encoded Bulk: maohanhan0\nBinned Storage Input With Input Handler: skyzy kizu\nWall Box Display & 8+8+8gt Full Precision Hopper crafting station: Young_cer\n5-wide Empty Box Bulk: SODOOREN\nFlush Floor Seamless Auto-Anvil Replacement: purpledragonnuke"
+  },
+  "styles": {},
+  "references": [],
+  "author_references": [],
+  "post": {
+    "threadId": "1576343830142386286",
+    "forumId": "1325016702731423744",
+    "continuingMessageIds": [
+      "1576343844860207125",
+      "1576343845531287644",
+      "1576343846470811852"
+    ],
+    "threadURL": "https://discord.com/channels/1325008017015701504/1576343830142386286",
+    "uploadMessageId": "1576343827449520168"
+  },
+  "archivedAt": 1795900054197,
+  "updatedAt": 1795900054197,
+  "num_comments": 0
+}

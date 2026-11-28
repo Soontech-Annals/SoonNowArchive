@@ -4,7 +4,7 @@
   "code": "ES",
   "category": "Archives",
   "description": "Full encoded storage systems, typically prototypes and not for use in a survival server",
-  "currentCodeId": 4,
+  "currentCodeId": 5,
   "entries": [
     {
       "id": "1390385824486391979",
@@ -25,6 +25,11 @@
       "id": "1487183029016199444",
       "code": "ES004",
       "path": "ES004_Aeternum_Main_Storage"
+    },
+    {
+      "id": "1576339923760586853",
+      "code": "ES005",
+      "path": "ES005_Fully_Binary-Encoded_Main_Storage"
     }
   ]
 }
