@@ -36,21 +36,29 @@ Slimeless Hopperspeed IsBox + 3 Way Box Fill Level Sorter: 77777777777777777777
 Hopperspeed IsBox Sorter: bigwer
 Compact Analog Clock: rainyt
 Splitter: 77777777777777777777
-Encoder: basil
+Encoder:dashie47
 Thread Preprocessing: caviar486
 Unstackable Item Sorter: commandleo
-Unstackable Item Encoder: basil
+Unstackable Item Encoder: dashie47
 Allay Based Sulfer Cube Bucker Sorter: hoiilc
 8gt MBS & 1wt 16gt MBS & 2wt 16gt MBS: 77777777777777777777
 Hyperthreaded Whitelister Temp v2: TisUnfortunate Lukeem
 1040 Temp: Vincent 77777777777777777777
 3wt 4x Hopper Speed Pair Merger Array: 77777777777777777777 vincent in wreg
 40bps comparator readouts binary encoding matrix hall with individual Palla Logic: OBI
+2gt deserializers are by crain
 Binary Encoded Bulk: maohanhan0
 Binned Storage Input With Input Handler: skyzy kizu
 Wall Box Display & 8+8+8gt Full Precision Hopper crafting station: Young_cer
 5-wide Empty Box Bulk: SODOOREN
 Flush Floor Seamless Auto-Anvil Replacement: purpledragonnuke
+Matrix hall slice was made by Crain
+1x boxloaders which are by PyraLeft
+decoders for matrix is by Floppydonkeyni
+Top output decoder by Dashie47
+8bit and 10bit encoder by Dashie47
+toggle buffer grouper is by Dashie47
+Request Manager by Dashie47, Skyzy and Heilzmaker
 
 ## Other Images
 <img src="images/2.png?raw=1" height="300px">
