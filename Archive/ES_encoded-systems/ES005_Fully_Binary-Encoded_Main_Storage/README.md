@@ -59,6 +59,7 @@ Top output decoder by Dashie47
 8bit and 10bit encoder by Dashie47
 toggle buffer grouper is by Dashie47
 Request Manager by Dashie47, Skyzy and Heilzmaker
+Floor Box Manual Loader by wait_O
 
 ## Other Images
 <img src="images/2.png?raw=1" height="300px">
@@ -66,6 +67,7 @@ Request Manager by Dashie47, Skyzy and Heilzmaker
 <img src="images/3.png?raw=1" height="300px">
 
 ## Resources
-- [ES005_16x40bps_v2.2.76.litematic](attachments/ES005_16x40bps_v2.2.76.litematic): MC 1.21.11, Size 464x67x208 blocks
+- [ES005_Full_Binary_Encoded_MS_v2.2.77.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.77.zip): MC 1.21.11
+- [ES005_Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip): MC 1.21.11
 - [ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic): MC 1.21.11, Size 464x67x208 blocks
 - [ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic): MC 1.21.11, Size 464x67x208 blocks

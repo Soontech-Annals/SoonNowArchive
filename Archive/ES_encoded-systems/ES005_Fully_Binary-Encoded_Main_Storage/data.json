@@ -99,10 +99,10 @@
   ],
   "attachments": [
     {
-      "id": "1576341218433179726",
-      "name": "ES005_16x40bps_v2.2.76.litematic",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576341218433179726/16x40bps_v2.2.76.litematic?ex=6b0c91a9&is=6b0b4029&hm=00f65ca90f0cd23cb87bd227f4ced10d0d17ff7e11aaec95d30cfb0e57378c24&",
-      "timestamp": 1795899432370,
+      "id": "1576687645738795008",
+      "name": "ES005_Full_Binary_Encoded_MS_v2.2.77.zip",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576687645738795008/Full_Binary_Encoded_MS_v2.2.77.zip?ex=6b0dd44c&is=6b0c82cc&hm=281c3367987204239207ea95b0a90177c094889c1b517b60fef62c77b6553538&",
+      "timestamp": 1795982026606,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -111,21 +111,60 @@
       },
       "source": "DirectUpload",
       "description": "",
-      "contentType": "unknown",
+      "contentType": "application/zip",
       "canDownload": true,
-      "hash": "ede9b2f70f0af09cca29b4fc693775a022bcaa97b1db30d9e1c40c275385854f",
-      "path": "attachments/ES005_16x40bps_v2.2.76.litematic",
-      "size": 600212,
-      "litematic": {
-        "size": "464x67x208",
-        "version": "1.21.11"
-      }
+      "hash": "d18c2a062eee0dafd9622df8f62db29bb59e87ae83e6b6870e05d3207994b56f",
+      "path": "attachments/ES005_Full_Binary_Encoded_MS_v2.2.77.zip",
+      "size": 1417132,
+      "wdls": [
+        {
+          "path": "Full Binary Encoded MS v2.2.77",
+          "version": "1.21.11",
+          "levelName": "Full Binary Encoded MS V2.2.77"
+        }
+      ],
+      "wdl": {
+        "version": "1.21.11",
+        "optimized": true
+      },
+      "unoptimizedSize": 1417132
     },
     {
-      "id": "1576560941624201296",
+      "id": "1576687965608870230",
+      "name": "ES005_Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576687965608870230/Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip?ex=6b0dd498&is=6b0c8318&hm=eb08686ee1cabbb2c8547b4f5e27f540a4e227ad8b7219af5e504bb09bb0b1e7&",
+      "timestamp": 1795982102974,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "application/zip",
+      "canDownload": true,
+      "hash": "913ee2d24f308325bed7834b56a6a4b95875a932ed778fa826badf52a457d9d5",
+      "path": "attachments/ES005_Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip",
+      "size": 1624977,
+      "wdls": [
+        {
+          "path": "Full Binary Encoded MS v2.2.77 EN Version",
+          "version": "1.21.11",
+          "levelName": "Full Binary Encoded MS EN Ver"
+        }
+      ],
+      "wdl": {
+        "version": "1.21.11",
+        "optimized": true
+      },
+      "unoptimizedSize": 4035846
+    },
+    {
+      "id": "1576688120655646896",
       "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576560941624201296/16x40bps_Full_Encoded_MS_v2.2.77.litematic?ex=6b0d5e4b&is=6b0c0ccb&hm=944539ec02af337d41e1f1781b4417efe390f8538acd4cccd65f4a9a6047925c&",
-      "timestamp": 1795951817606,
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576688120655646896/16x40bps_Full_Encoded_MS_v2.2.77.litematic?ex=6b0dd4bd&is=6b0c833d&hm=61c04e34cc161f78ca13073acaaab06a6453733522da291b3cb526087aa0a4d8&",
+      "timestamp": 1795982139893,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -136,19 +175,19 @@
       "description": "",
       "contentType": "unknown",
       "canDownload": true,
-      "hash": "ecda7ed732993c77d898f7b79c6febf774df64f3a1d11e43d1884fe7706a35a0",
+      "hash": "0a82642d1b0bf6d379c038f8fb4f415d26115caa17abcbe2bc0ee9db1ca1d4f3",
       "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic",
-      "size": 600522,
+      "size": 600472,
       "litematic": {
         "size": "464x67x208",
         "version": "1.21.11"
       }
     },
     {
-      "id": "1576561106942697602",
+      "id": "1576688183654219986",
       "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576561106942697602/16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic?ex=6b0d5e72&is=6b0c0cf2&hm=543fb9e63329922afcaf28ec7ef532547d8c42c9f5a466c0f063c515fb91a923&",
-      "timestamp": 1795951858063,
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576688183654219986/16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic?ex=6b0dd4cc&is=6b0c834c&hm=465f6afd8135398f4a528c95f247cdf6a1cf0883b06160e0754a8d10d6297715&",
+      "timestamp": 1795982155592,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -159,9 +198,9 @@
       "description": "",
       "contentType": "unknown",
       "canDownload": true,
-      "hash": "1a55ab0ce2c96fc4b21e0798108bf9f6c9d317cfe250a44811af4829870a1627",
+      "hash": "92fe7caf6999531a32564bdf3df6188e6aacd27f1fb7978ae9884f95863ecf3d",
       "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic",
-      "size": 599201,
+      "size": 600241,
       "litematic": {
         "size": "464x67x208",
         "version": "1.21.11"
@@ -190,7 +229,7 @@
       "Unlocked Hoppers: 752, accounting for 7.1% of the entire system."
     ],
     "notes": "- The system underwent two HC8 item tests prior to release, with no further bugs founded. If you encounter any issues during your testing, please report them to me, and I will address them when I have time.\n- Except for the bulk item section, the wiring, water streams, processing logic and many other components were all completed by me and maohanhan0. Much appreciate to maohanhan0 for his help in refining the design of this main storage.",
-    "compatibility": "- Item Layout: 1.26.4 (Encoder Chests filling completed in version 1.21.11).The encoder and matrix hall have reserved slots for 1.26.4 items and signs.Encoder filling utilizes the STX script by commandleo.\nCredits(in no particular order)\nSlimeblock based Hopperspeed IsBox + 3 Way Box Fill Level Sorter: Hluanlaio_O\nSlimeless Hopperspeed IsBox + 3 Way Box Fill Level Sorter: 77777777777777777777\nHopperspeed IsBox Sorter: bigwer\nCompact Analog Clock: rainyt\nSplitter: 77777777777777777777\nEncoder:dashie47\nThread Preprocessing: caviar486\nUnstackable Item Sorter: commandleo\nUnstackable Item Encoder: dashie47\nAllay Based Sulfer Cube Bucker Sorter: hoiilc\n8gt MBS & 1wt 16gt MBS & 2wt 16gt MBS: 77777777777777777777\nHyperthreaded Whitelister Temp v2: TisUnfortunate Lukeem\n1040 Temp: Vincent 77777777777777777777\n3wt 4x Hopper Speed Pair Merger Array: 77777777777777777777 vincent in wreg\n40bps comparator readouts binary encoding matrix hall with individual Palla Logic: OBI\n2gt deserializers are by crain\nBinary Encoded Bulk: maohanhan0\nBinned Storage Input With Input Handler: skyzy kizu\nWall Box Display & 8+8+8gt Full Precision Hopper crafting station: Young_cer\n5-wide Empty Box Bulk: SODOOREN\nFlush Floor Seamless Auto-Anvil Replacement: purpledragonnuke\nMatrix hall slice was made by Crain\n1x boxloaders which are by PyraLeft\ndecoders for matrix is by Floppydonkeyni\nTop output decoder by Dashie47\n8bit and 10bit encoder by Dashie47\ntoggle buffer grouper is by Dashie47\nRequest Manager by Dashie47, Skyzy and Heilzmaker"
+    "compatibility": "- Item Layout: 1.26.4 (Encoder Chests filling completed in version 1.21.11).The encoder and matrix hall have reserved slots for 1.26.4 items and signs.Encoder filling utilizes the STX script by commandleo.\nCredits(in no particular order)\nSlimeblock based Hopperspeed IsBox + 3 Way Box Fill Level Sorter: Hluanlaio_O\nSlimeless Hopperspeed IsBox + 3 Way Box Fill Level Sorter: 77777777777777777777\nHopperspeed IsBox Sorter: bigwer\nCompact Analog Clock: rainyt\nSplitter: 77777777777777777777\nEncoder:dashie47\nThread Preprocessing: caviar486\nUnstackable Item Sorter: commandleo\nUnstackable Item Encoder: dashie47\nAllay Based Sulfer Cube Bucker Sorter: hoiilc\n8gt MBS & 1wt 16gt MBS & 2wt 16gt MBS: 77777777777777777777\nHyperthreaded Whitelister Temp v2: TisUnfortunate Lukeem\n1040 Temp: Vincent 77777777777777777777\n3wt 4x Hopper Speed Pair Merger Array: 77777777777777777777 vincent in wreg\n40bps comparator readouts binary encoding matrix hall with individual Palla Logic: OBI\n2gt deserializers are by crain\nBinary Encoded Bulk: maohanhan0\nBinned Storage Input With Input Handler: skyzy kizu\nWall Box Display & 8+8+8gt Full Precision Hopper crafting station: Young_cer\n5-wide Empty Box Bulk: SODOOREN\nFlush Floor Seamless Auto-Anvil Replacement: purpledragonnuke\nMatrix hall slice was made by Crain\n1x boxloaders which are by PyraLeft\ndecoders for matrix is by Floppydonkeyni\nTop output decoder by Dashie47\n8bit and 10bit encoder by Dashie47\ntoggle buffer grouper is by Dashie47\nRequest Manager by Dashie47, Skyzy and Heilzmaker\nFloor Box Manual Loader by wait_O"
   },
   "styles": {},
   "references": [],
@@ -199,14 +238,15 @@
     "threadId": "1576343830142386286",
     "forumId": "1325016702731423744",
     "continuingMessageIds": [
-      "1576343844860207125",
-      "1576343845531287644",
-      "1576343846470811852"
+      "1576689495833710594",
+      "1576689497779863664",
+      "1576689498849411103",
+      "1576689500032344246"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1576343830142386286",
-    "uploadMessageId": "1576562095384830183"
+    "uploadMessageId": "1576689482328047667"
   },
   "archivedAt": 1795900054197,
-  "updatedAt": 1795952093809,
+  "updatedAt": 1795982464831,
   "num_comments": 0
 }
