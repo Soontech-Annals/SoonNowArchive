@@ -22,6 +22,10 @@
     {
       "id": "1325878187607195729",
       "name": "Functional"
+    },
+    {
+      "id": "1325878168414064670",
+      "name": "Untested"
     }
   ],
   "images": [
@@ -116,6 +120,52 @@
         "size": "464x67x208",
         "version": "1.21.11"
       }
+    },
+    {
+      "id": "1576560941624201296",
+      "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576560941624201296/16x40bps_Full_Encoded_MS_v2.2.77.litematic?ex=6b0d5e4b&is=6b0c0ccb&hm=944539ec02af337d41e1f1781b4417efe390f8538acd4cccd65f4a9a6047925c&",
+      "timestamp": 1795951817606,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "unknown",
+      "canDownload": true,
+      "hash": "ecda7ed732993c77d898f7b79c6febf774df64f3a1d11e43d1884fe7706a35a0",
+      "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic",
+      "size": 600522,
+      "litematic": {
+        "size": "464x67x208",
+        "version": "1.21.11"
+      }
+    },
+    {
+      "id": "1576561106942697602",
+      "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576561106942697602/16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic?ex=6b0d5e72&is=6b0c0cf2&hm=543fb9e63329922afcaf28ec7ef532547d8c42c9f5a466c0f063c515fb91a923&",
+      "timestamp": 1795951858063,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "unknown",
+      "canDownload": true,
+      "hash": "1a55ab0ce2c96fc4b21e0798108bf9f6c9d317cfe250a44811af4829870a1627",
+      "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic",
+      "size": 599201,
+      "litematic": {
+        "size": "464x67x208",
+        "version": "1.21.11"
+      }
     }
   ],
   "records": {
@@ -154,9 +204,9 @@
       "1576343846470811852"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1576343830142386286",
-    "uploadMessageId": "1576343827449520168"
+    "uploadMessageId": "1576562095384830183"
   },
   "archivedAt": 1795900054197,
-  "updatedAt": 1795906196560,
+  "updatedAt": 1795952093809,
   "num_comments": 0
 }

@@ -3,7 +3,7 @@
 
 **Authors:** *NatsuKa_OvO*
 
-**Tags:** *Functional*
+**Tags:** *Functional, Untested*
 
 **Original post:** [View on Discord](https://discord.com/channels/1325008017015701504/1576343830142386286)
 
@@ -67,3 +67,5 @@ Request Manager by Dashie47, Skyzy and Heilzmaker
 
 ## Resources
 - [ES005_16x40bps_v2.2.76.litematic](attachments/ES005_16x40bps_v2.2.76.litematic): MC 1.21.11, Size 464x67x208 blocks
+- [ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic): MC 1.21.11, Size 464x67x208 blocks
+- [ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77_EN_version.litematic): MC 1.21.11, Size 464x67x208 blocks
