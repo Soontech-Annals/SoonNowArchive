@@ -67,6 +67,9 @@ Floor Box Manual Loader by wait_O
 <img src="images/3.png?raw=1" height="300px">
 
 ## Resources
+- [ES005_1.png](attachments/ES005_1.png): image/png
+- [ES005_2.png](attachments/ES005_2.png): image/png
+- [ES005_3.png](attachments/ES005_3.png): image/png
 - [ES005_Full_Binary_Encoded_MS_v2.2.77.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.77.zip): MC 1.21.11
 - [ES005_Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.77_EN_Version.zip): MC 1.21.11
 - [ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.77.litematic): MC 1.21.11, Size 464x67x208 blocks
