@@ -60,6 +60,7 @@ Top output decoder by Dashie47
 toggle buffer grouper is by Dashie47
 Request Manager by Dashie47, Skyzy and Heilzmaker
 Floor Box Manual Loader by wait_O
+Hidden Enchanting Table by Alan_SHIFT
 
 ## Other Images
 <img src="images/2.png?raw=1" height="300px">
