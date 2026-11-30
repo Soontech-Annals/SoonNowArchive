@@ -99,76 +99,6 @@
   ],
   "attachments": [
     {
-      "id": "1576339924997902447",
-      "name": "ES005_1.png",
-      "contentType": "image/png",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576339924997902447/1.png?ex=6b0d3935&is=6b0be7b5&hm=d78140ac5ec2e3ef9534e606df57fd5b1881ff106e515ee96bdff47eae458eeb&",
-      "timestamp": 1795899124804,
-      "author": {
-        "type": "discord-in-guild",
-        "id": "889382211902648341",
-        "username": "goifld",
-        "displayName": "NatsuKa_OvO",
-        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
-      },
-      "source": "MessageAttachment",
-      "description": "",
-      "size": 15134509,
-      "canDownload": true,
-      "hash": "d04eb88054ab4e7435d0eb6888cb9447f2cd42a561a59a44e28e2d93475c82a8",
-      "path": "attachments/ES005_1.png",
-      "image": {
-        "width": 4096,
-        "height": 4096
-      }
-    },
-    {
-      "id": "1576340769369890988",
-      "name": "ES005_2.png",
-      "contentType": "image/png",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576340769369890988/2.png?ex=6b0d39fe&is=6b0be87e&hm=12e50b99641126932f3f6f8a6811f7743f34645a46cd66795925e8561ca70899&",
-      "timestamp": 1795899326621,
-      "author": {
-        "type": "discord-external",
-        "id": "1576340763380289713",
-        "username": "NatsuKa_OvO",
-        "iconURL": "https://cdn.discordapp.com/avatars/1576340763380289713/76ab4961c05919131974da9f981cc1c6.webp"
-      },
-      "source": "MessageAttachment",
-      "description": "",
-      "size": 8087120,
-      "canDownload": true,
-      "hash": "c8e91d591c387708ab8f2653b0653b75edba53c2a805f46eedb0f0388ba662ed",
-      "path": "attachments/ES005_2.png",
-      "image": {
-        "width": 4096,
-        "height": 4096
-      }
-    },
-    {
-      "id": "1576340979101868274",
-      "name": "ES005_3.png",
-      "contentType": "image/png",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576340979101868274/3.png?ex=6b0d3a30&is=6b0be8b0&hm=16fba17954724d4b1029410d720fc96233e216e66db29835d2e93434aeb9a68b&",
-      "timestamp": 1795899376636,
-      "author": {
-        "type": "discord-external",
-        "id": "1576340970063143064",
-        "username": "NatsuKa_OvO",
-        "iconURL": "https://cdn.discordapp.com/avatars/1576340970063143064/76ab4961c05919131974da9f981cc1c6.webp"
-      },
-      "source": "MessageAttachment",
-      "description": "",
-      "size": 12151047,
-      "canDownload": true,
-      "hash": "86e803e2f54da599362e7171934cadfe10525184548a6ebc4c7ed7a29164c3ee",
-      "path": "attachments/ES005_3.png",
-      "image": {
-        "width": 4096,
-        "height": 4096
-      }
-    },
-    {
       "id": "1576700325572902922",
       "name": "ES005_Full_Binary_Encoded_MS_v2.2.77.zip",
       "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1576700325572902922/Full_Binary_Encoded_MS_v2.2.77.zip?ex=6b0de01b&is=6b0c8e9b&hm=7ccdee6460ad9c48bc1f27be372db7a1bf8b33908593313c0b190511d209c205&",
@@ -275,6 +205,29 @@
         "size": "464x67x208",
         "version": "1.21.11"
       }
+    },
+    {
+      "id": "1577103646959865897",
+      "name": "ES005_drawio.png",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577103646959865897/drawio.png?ex=6b0f57ba&is=6b0e063a&hm=6d3f1874f350441df0196e97851582dea9f55071d2df57a950fbfa2f2e402177&",
+      "timestamp": 1796081209054,
+      "author": {
+        "type": "discord-external",
+        "id": "889382211902648341",
+        "username": "goifld",
+        "iconURL": "https://cdn.discordapp.com/avatars/889382211902648341/547c5b221c25324b398abf2b980ff0e5.webp"
+      },
+      "source": "DirectUpload",
+      "description": "",
+      "contentType": "image/png",
+      "canDownload": true,
+      "hash": "f90167a2160dcbca139a0b133a6c0e73efcb9db92f257db62dbef0676810816e",
+      "path": "attachments/ES005_drawio.png",
+      "size": 2644647,
+      "image": {
+        "width": 8684,
+        "height": 6544
+      }
     }
   ],
   "records": {
@@ -312,14 +265,12 @@
       "1576700998750183567",
       "1576701000285290558",
       "1576701001396912259",
-      "1576701002416001127",
-      "1576701003204399135",
-      "1576701003968024870"
+      "1576701002416001127"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1576343830142386286",
-    "uploadMessageId": "1576700971411701770"
+    "uploadMessageId": "1577103982751649833"
   },
   "archivedAt": 1795900054197,
-  "updatedAt": 1795992911665,
+  "updatedAt": 1796081288104,
   "num_comments": 0
 }
