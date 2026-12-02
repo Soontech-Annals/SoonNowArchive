@@ -4,7 +4,7 @@
   "code": "SG",
   "category": "Archives",
   "description": "A splitter takes mixed item input and outputs single type boxes",
-  "currentCodeId": 6,
+  "currentCodeId": 7,
   "entries": [
     {
       "id": "1483704055048962160",
@@ -35,6 +35,11 @@
       "id": "1574806827676467200",
       "code": "SG006",
       "path": "SG006_BriccSplit_v1.2"
+    },
+    {
+      "id": "1577489235890675742",
+      "code": "SG007",
+      "path": "SG007_8x_MiniSplitty"
     }
   ]
 }

@@ -1,0 +1,143 @@
+{
+  "id": "1577489235890675742",
+  "name": "8x MiniSplitty",
+  "code": "SG007",
+  "reservedCodes": [
+    "SG007"
+  ],
+  "pastPostThreadIds": [
+    "1577490192581918842"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "727730797049806898",
+      "username": "sskyzy",
+      "displayName": "skyzy",
+      "iconURL": "https://cdn.discordapp.com/avatars/727730797049806898/00d0b08b860ed57fbd2c228943b0de07.webp"
+    },
+    {
+      "type": "discord-in-guild",
+      "id": "1423911333883154452",
+      "username": "dashie_47",
+      "displayName": "Dashie",
+      "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/78da16d81cb17c94589b5f17863970df.webp"
+    }
+  ],
+  "endorsers": [],
+  "tags": [
+    {
+      "id": "1325142610133782659",
+      "name": "Functional"
+    }
+  ],
+  "images": [
+    {
+      "id": "1577489236192526507",
+      "name": "area_render_14_.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1577489235890675742/1577489236192526507/area_render_14_.png?ex=6b10bed6&is=6b0f6d56&hm=25a00d539fb73dce760ff3435980e8aeb78d8f65d864d20dc08731c43d81a491&",
+      "timestamp": 1796173142169,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/78da16d81cb17c94589b5f17863970df.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "Split my boxes cutely",
+      "size": 118416,
+      "canDownload": true,
+      "width": 1000,
+      "height": 474,
+      "path": "images/area_render_14_.png",
+      "hash": "de2cdf441054b58e4d12f7d7de0f540b6de6c371c29c18197896fc47ade69705",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1577489235890675742/1577489712124530748/1577489236192526507-area_render_14_.png?ex=6b10bf47&is=6b0f6dc7&hm=a5af703e6a3f1c4b1c245726d646a4d68bd6bfd9e8a902c42afe4ffdbe2ff1dc&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1577489800846516365",
+      "name": "SG007_MiniSplitty_v1.0.litematic",
+      "contentType": "unknown",
+      "url": "https://cdn.discordapp.com/attachments/1577489235890675742/1577489800846516365/MiniSplitty_v1.0.litematic?ex=6b10bf5c&is=6b0f6ddc&hm=5a7e8a35f615e98f0a77b300fad84dcb61ee8f5cc8b651fa89e9f5d8c9d8d7bd&",
+      "timestamp": 1796173276968,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/78da16d81cb17c94589b5f17863970df.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "Splitter schem",
+      "size": 4568,
+      "canDownload": true,
+      "hash": "3b858a88a2de7e950fb19de27bc1ab5566c4f9a56cb74ae21eafe88390c18681",
+      "path": "attachments/SG007_MiniSplitty_v1.0.litematic",
+      "litematic": {
+        "size": "22x8x6",
+        "version": "26.3"
+      }
+    }
+  ],
+  "records": {
+    "description": "Takes shulker boxes and separates them into their own item type boxes very cutely cuz it's tiny.",
+    "features": [
+      "Smallest Reliable Splitter period",
+      "Min hopper slice",
+      "Easily resettable",
+      "Counter based status outputs"
+    ],
+    "considerations": [
+      "Requires external Unstackable Item handling",
+      "Slow assignment and deassignment compared to other designs",
+      "Global Clock is not reliably pausable; it will also break boxes with items still inside into the empty box output",
+      "No in-slice readout for empty box availability. This creates a known edge case where boxes with small amounts of many item types can break the splitter. This has never occurred naturally with even high-variance survival boxes, but is more likely when Unstackables need their own boxes; with a couple of boxes full of Unstackables, it is extremely likely to happen."
+    ],
+    "notes": "Slice: <@727730797049806898>; Frontend: <@1423911333883154452>"
+  },
+  "styles": {},
+  "references": [
+    {
+      "type": "userMention",
+      "user": {
+        "type": "discord-in-guild",
+        "id": "727730797049806898",
+        "username": "sskyzy",
+        "iconURL": "https://cdn.discordapp.com/avatars/727730797049806898/00d0b08b860ed57fbd2c228943b0de07.webp",
+        "displayName": "skyzy"
+      },
+      "matches": [
+        "<@727730797049806898>"
+      ]
+    },
+    {
+      "type": "userMention",
+      "user": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/78da16d81cb17c94589b5f17863970df.webp",
+        "displayName": "Dashie"
+      },
+      "matches": [
+        "<@1423911333883154452>"
+      ]
+    }
+  ],
+  "author_references": [],
+  "post": {
+    "threadId": "1577490192581918842",
+    "forumId": "1325016579687059478",
+    "continuingMessageIds": [
+      "1577490202698584276"
+    ],
+    "threadURL": "https://discord.com/channels/1325008017015701504/1577490192581918842",
+    "uploadMessageId": "1577490189582860329"
+  },
+  "archivedAt": 1796173368573,
+  "updatedAt": 1796173368573,
+  "num_comments": 0
+}
