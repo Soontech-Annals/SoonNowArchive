@@ -145,10 +145,10 @@
       }
     },
     {
-      "id": "1577958787044610169",
-      "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.79.litematic",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577958787044610169/16x40bps_Full_Encoded_MS_v2.2.79.litematic?ex=6b127423&is=6b1122a3&hm=c4aaafa84693c8a8bc99ddc6d163447f4d92da5475d5d5ba6ec8ecdd6f5b03da&",
-      "timestamp": 1796285090230,
+      "id": "1577967233563369506",
+      "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.80.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577967233563369506/16x40bps_Full_Encoded_MS_v2.2.80.litematic?ex=6b127c01&is=6b112a81&hm=dde7e71fa2660b8257834194cf6f06a74d1b7a664a9ed47b60858eddde8e6a95&",
+      "timestamp": 1796287104367,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -159,19 +159,19 @@
       "description": "",
       "contentType": "unknown",
       "canDownload": true,
-      "hash": "0374b3fbea01da0a827cf02b602ac6484dc35ff3c636ec09ad45f241d927eccc",
-      "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.79.litematic",
-      "size": 597241,
+      "hash": "388ae1d2cd89a000c7fb14e36159886ff379611d395b398b121ba96b152fdb38",
+      "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.80.litematic",
+      "size": 593859,
       "litematic": {
         "size": "464x67x208",
         "version": "1.21.11"
       }
     },
     {
-      "id": "1577959108093681664",
-      "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.79_EN_version.litematic",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577959108093681664/16x40bps_Full_Encoded_MS_v2.2.79_EN_version.litematic?ex=6b127470&is=6b1122f0&hm=3036ee12c7e2fb9353dc8388f0042c1bba3e5b91fb2a1c6f1c693daa10a23adb&",
-      "timestamp": 1796285167251,
+      "id": "1577967307932696646",
+      "name": "ES005_16x40bps_Full_Encoded_MS_v2.2.80_EN_version.litematic",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577967307932696646/16x40bps_Full_Encoded_MS_v2.2.80_EN_version.litematic?ex=6b127c13&is=6b112a93&hm=8a309a2084188c2269b7d6ccd454e93219f60500618981aafbebb3bb2c17fb51&",
+      "timestamp": 1796287122541,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -182,19 +182,19 @@
       "description": "",
       "contentType": "unknown",
       "canDownload": true,
-      "hash": "5f79bec472fdae5e62f8a43c1c12cbdbda46850de21760210ce4db5eede6c83e",
-      "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.79_EN_version.litematic",
-      "size": 598847,
+      "hash": "3408c7b8fa79cc49611aac23d22849e17b791ee799b2109b925ee783f8725446",
+      "path": "attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.80_EN_version.litematic",
+      "size": 599647,
       "litematic": {
         "size": "464x67x208",
         "version": "1.21.11"
       }
     },
     {
-      "id": "1577960420440809512",
-      "name": "ES005_Full_Binary_Encoded_MS_v2.2.79.zip",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577960420440809512/Full_Binary_Encoded_MS_v2.2.79.zip?ex=6b1275a9&is=6b112429&hm=76d432b47634c202f3735d36fa38ad82e4d20e4b0cd5bdb3ac163eacccc3dfc7&",
-      "timestamp": 1796285479787,
+      "id": "1577967427667628062",
+      "name": "ES005_Full_Binary_Encoded_MS_v2.2.80.zip",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577967427667628062/Full_Binary_Encoded_MS_v2.2.80.zip?ex=6b127c2f&is=6b112aaf&hm=82104949d7a2383447a6f996119d861d180d455b540f6a269bf4f64aff4bb120&",
+      "timestamp": 1796287149960,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -205,27 +205,27 @@
       "description": "",
       "contentType": "application/zip",
       "canDownload": true,
-      "hash": "777ec13a4f3a0ddcac18c8e2995fe781445a0e26914b8725d85b8a087ecf9064",
-      "path": "attachments/ES005_Full_Binary_Encoded_MS_v2.2.79.zip",
-      "size": 2270185,
+      "hash": "42bf1d804a0698de068b1a3896b1d1c42d8079cbaac5aaed88e5de655ec1b9ff",
+      "path": "attachments/ES005_Full_Binary_Encoded_MS_v2.2.80.zip",
+      "size": 2214579,
       "wdls": [
         {
-          "path": "Full Binary Encoded MS v2.2.79",
+          "path": "Full Binary Encoded MS v2.2.80",
           "version": "1.21.11",
-          "levelName": "Full Binary Encoded MS V2.2.79"
+          "levelName": "Full Binary Encoded MS V2.2.80"
         }
       ],
       "wdl": {
         "version": "1.21.11",
         "optimized": true
       },
-      "unoptimizedSize": 2270185
+      "unoptimizedSize": 2214579
     },
     {
-      "id": "1577960548237049896",
-      "name": "ES005_Full_Binary_Encoded_MS_v2.2.79_EN_Version.zip",
-      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577960548237049896/Full_Binary_Encoded_MS_v2.2.79_EN_Version.zip?ex=6b1275c7&is=6b112447&hm=c0d2a4955c7f060210f5f138fb3bb459bcdb3a2207c304cbfa41257b880e31bf&",
-      "timestamp": 1796285510136,
+      "id": "1577967562296397844",
+      "name": "ES005_Full_Binary_Encoded_MS_v2.2.80_EN_Version.zip",
+      "url": "https://cdn.discordapp.com/attachments/1576339923760586853/1577967562296397844/Full_Binary_Encoded_MS_v2.2.80_EN_Version.zip?ex=6b127c50&is=6b112ad0&hm=541db2efa7e11d602c2a826e5ca7adf79455ce0054ba16297601acbcbd63904a&",
+      "timestamp": 1796287182698,
       "author": {
         "type": "discord-external",
         "id": "889382211902648341",
@@ -236,12 +236,12 @@
       "description": "",
       "contentType": "application/zip",
       "canDownload": true,
-      "hash": "04ad4b5eab61e190e8b3aac059a8022529f02a9b18c0ace5f787fddfee84374f",
-      "path": "attachments/ES005_Full_Binary_Encoded_MS_v2.2.79_EN_Version.zip",
-      "size": 1862826,
+      "hash": "a457f70900635728eb6d29a28cc2bd1398d3ae6d5e627295847a40584732c347",
+      "path": "attachments/ES005_Full_Binary_Encoded_MS_v2.2.80_EN_Version.zip",
+      "size": 1868216,
       "wdls": [
         {
-          "path": "Full Binary Encoded MS v2.2.79 EN Version",
+          "path": "Full Binary Encoded MS v2.2.80 EN Version",
           "version": "1.21.11",
           "levelName": "Full Binary Encoded MS EN Ver"
         }
@@ -250,7 +250,7 @@
         "version": "1.21.11",
         "optimized": true
       },
-      "unoptimizedSize": 5229870
+      "unoptimizedSize": 5772354
     }
   ],
   "records": {
@@ -292,9 +292,9 @@
       "1577478077657907332"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1576343830142386286",
-    "uploadMessageId": "1577960863745441862"
+    "uploadMessageId": "1577968103160029305"
   },
   "archivedAt": 1795900054197,
-  "updatedAt": 1796285584503,
+  "updatedAt": 1796287310606,
   "num_comments": 0
 }
