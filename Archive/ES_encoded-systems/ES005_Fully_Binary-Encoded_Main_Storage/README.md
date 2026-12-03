@@ -68,9 +68,9 @@ Hidden Enchanting Table by Alan_SHIFT
 <img src="images/3.png?raw=1" height="300px">
 
 ## Resources
-- [ES005_Full_Binary_Encoded_MS_v2.2.78.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.78.zip): MC 1.21.11
-- [ES005_Full_Binary_Encoded_MS_v2.2.78_EN_Version.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.78_EN_Version.zip): MC 1.21.11
-- [ES005_16x40bps_Full_Encoded_MS_v2.2.78.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.78.litematic): MC 1.21.11, Size 464x67x208 blocks
-- [ES005_16x40bps_Full_Encoded_MS_v2.2.78_EN_version.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.78_EN_version.litematic): MC 1.21.11, Size 464x67x208 blocks
 - [ES005_Fully_Binary_Encoded_MS_Flowchart.drawio.png](attachments/ES005_Fully_Binary_Encoded_MS_Flowchart.drawio.png): image/png
 - [ES005_Fully_Binary_Encoded_MS_Flowchart_EN_Ver.png](attachments/ES005_Fully_Binary_Encoded_MS_Flowchart_EN_Ver.png): image/png
+- [ES005_16x40bps_Full_Encoded_MS_v2.2.79.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.79.litematic): MC 1.21.11, Size 464x67x208 blocks
+- [ES005_16x40bps_Full_Encoded_MS_v2.2.79_EN_version.litematic](attachments/ES005_16x40bps_Full_Encoded_MS_v2.2.79_EN_version.litematic): MC 1.21.11, Size 464x67x208 blocks
+- [ES005_Full_Binary_Encoded_MS_v2.2.79.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.79.zip): MC 1.21.11
+- [ES005_Full_Binary_Encoded_MS_v2.2.79_EN_Version.zip](attachments/ES005_Full_Binary_Encoded_MS_v2.2.79_EN_Version.zip): MC 1.21.11
