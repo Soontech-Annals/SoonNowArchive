@@ -1,0 +1,175 @@
+{
+  "id": "1579163119568158821",
+  "name": "HyperFiM Temp",
+  "code": "IM007",
+  "reservedCodes": [
+    "IM007"
+  ],
+  "pastPostThreadIds": [
+    "1579166383860748389"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "1423911333883154452",
+      "username": "dashie_47",
+      "displayName": "Dashie",
+      "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/0c34824e1719bdf2faa106b74fa37560.webp"
+    }
+  ],
+  "endorsers": [],
+  "tags": [
+    {
+      "id": "1325160898469433445",
+      "name": "Functional"
+    }
+  ],
+  "images": [
+    {
+      "id": "1579163121052811496",
+      "name": "HyperFiM.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1579163121052811496/area_render_26_.png?ex=6b16d5c3&is=6b158443&hm=a77ed83a1eb49f7205158060bbc37574851029a9bd51c82ab06c897d26a18a2c&",
+      "timestamp": 1796572227137,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/0c34824e1719bdf2faa106b74fa37560.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 327835,
+      "canDownload": true,
+      "width": 1200,
+      "height": 697,
+      "path": "images/HyperFiM.png",
+      "hash": "104846f2ffceacfa0663d4fdab3e268699dbd149fd08a77a979875b12c34cdea",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1579163119568158821/1579163722138648707/1579163121052811496-hyperfim.png?ex=6b16d652&is=6b1584d2&hm=298a1dfc7838b4236a5e2789e8f03389160c54ed2465dd41087229c2a77ce6cf&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1579163917207343328",
+      "name": "IM007_HyperFiM_Temp_v1.0.litematic",
+      "contentType": "unknown",
+      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1579163917207343328/HyperFiM_Temp_v1.0.litematic?ex=6b16d681&is=6b158501&hm=95990f9b6b513ddf1975d5c85b2d5ba595577bd854bc8daa689d49e51dd1e6b7&",
+      "timestamp": 1796572417446,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/0c34824e1719bdf2faa106b74fa37560.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "Temp my Boxes",
+      "size": 5427,
+      "canDownload": true,
+      "hash": "ce177ee6391943542dd6209c27cb10ea31d1e8ad61386b7155921f71e771d578",
+      "path": "attachments/IM007_HyperFiM_Temp_v1.0.litematic",
+      "litematic": {
+        "size": "22x10x7",
+        "version": "26.3"
+      }
+    }
+  ],
+  "records": {
+    "description": "A box-processing system with temporary storage with whitelisting.",
+    "features": [
+      "Hyperthreaded box retrieval: the next box begins processing while the previous bucket is being returned.",
+      "One button can reset the entire temporary storage.",
+      "Simple to debug and operate.",
+      "Built-in whitelisting.",
+      "Outputs full whitelisted boxes separately.",
+      "Feel free to change the whitelister freely while the Temp isn't active, it doesn't start up the sequence until the Temp runs.",
+      "Accessible temp chests that you are free to take Boxes out of.",
+      "No idle cart.",
+      "Uses 41 hoppers.",
+      "Can store up to 408 unique partials (51 per slice).",
+      "Slice amount is adjustable without changing the wiring; 14 slices can be added, for 714 unique partials.",
+      "Dry-fire protection prevents scrambling the whitelister, but can lose hopper carts and put empty shulkers in the recombination dropper."
+    ],
+    "considerations": [
+      "Do not input empty boxes, mixed boxes or loose items of any kind in to this ever.",
+      "Do not manually put any items in the accessible temporary chests.",
+      "Dry firing can lose hopper carts and put empty shulkers in the recombination dropper."
+    ],
+    "instructions": [
+      "Just Plug this in your Variable Sorting and it works.",
+      "Use the single button to reset the entire temporary storage in case issues arise and double check all the containers."
+    ],
+    "notes": "Tested by <@577991168369885223>\nSmall contributions by <@496255535549775872>, <@1295694734546698245>, and <@719903397171560559>. \nTesting included a main-distribution waterstream run with millions of items; about a million random boxes in creative with random input; and tests in all directions and mirrors, in random locations with randomized dust update order. The random-box test checked item-type matching, whitelisting of full ejected boxes, association of temporary boxes with their whitelists, and that non-whitelisted items were not whitelisted.",
+    "compatibility": "1.19+"
+  },
+  "styles": {},
+  "references": [
+    {
+      "type": "userMention",
+      "user": {
+        "type": "discord-in-guild",
+        "id": "577991168369885223",
+        "username": "jayroi",
+        "iconURL": "https://cdn.discordapp.com/avatars/577991168369885223/2775f84c1b6a1241468c6efdc8a320ce.webp",
+        "displayName": "JayRoi"
+      },
+      "matches": [
+        "<@577991168369885223>"
+      ]
+    },
+    {
+      "type": "userMention",
+      "user": {
+        "type": "discord-in-guild",
+        "id": "496255535549775872",
+        "username": "kizuyuuu",
+        "iconURL": "https://cdn.discordapp.com/avatars/496255535549775872/b1fcfb5dffaaf1d828955b06b9c00c2d.webp",
+        "displayName": "Kizu"
+      },
+      "matches": [
+        "<@496255535549775872>"
+      ]
+    },
+    {
+      "type": "userMention",
+      "user": {
+        "type": "discord-in-guild",
+        "id": "1295694734546698245",
+        "username": "woop34_",
+        "iconURL": "https://cdn.discordapp.com/avatars/1295694734546698245/de64449b0a90d9548f3ff7d61092fbcb.webp",
+        "displayName": "Lukeem"
+      },
+      "matches": [
+        "<@1295694734546698245>"
+      ]
+    },
+    {
+      "type": "userMention",
+      "user": {
+        "type": "discord-in-guild",
+        "id": "719903397171560559",
+        "username": "pyraleftt",
+        "iconURL": "https://cdn.discordapp.com/avatars/719903397171560559/89945dc04af5e623947d1c963951c5c5.webp",
+        "displayName": "PyraLeft"
+      },
+      "matches": [
+        "<@719903397171560559>"
+      ]
+    }
+  ],
+  "author_references": [],
+  "post": {
+    "threadId": "1579166383860748389",
+    "forumId": "1325016085459636234",
+    "continuingMessageIds": [
+      "1579166393981739101",
+      "1579166394690572449"
+    ],
+    "threadURL": "https://discord.com/channels/1325008017015701504/1579166383860748389",
+    "uploadMessageId": "1579166380069232722"
+  },
+  "archivedAt": 1796573003808,
+  "updatedAt": 1796573003808,
+  "num_comments": 0
+}
