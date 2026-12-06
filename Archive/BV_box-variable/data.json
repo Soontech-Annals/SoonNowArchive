@@ -4,6 +4,12 @@
   "code": "BV",
   "category": "Archives",
   "description": "Box sorters which can set/reset filter type automatically",
-  "currentCodeId": 0,
-  "entries": []
+  "currentCodeId": 1,
+  "entries": [
+    {
+      "id": "1579163119568158821",
+      "code": "BV001",
+      "path": "BV001_HyperFiM_Temp"
+    }
+  ]
 }

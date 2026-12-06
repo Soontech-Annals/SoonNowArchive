@@ -5,7 +5,7 @@
 
 **Tags:** *Functional*
 
-**Original post:** [View on Discord](https://discord.com/channels/1325008017015701504/1579166383860748389)
+**Original post:** [View on Discord](https://discord.com/channels/1325008017015701504/1579174539810840606)
 
 A box-processing system with temporary storage with whitelisting.
 ## Features
@@ -36,5 +36,5 @@ Testing included a main-distribution waterstream run with millions of items; abo
 1.19+
 
 ## Resources
-- [IM007_HyperFiM_Temp_v1.0.litematic](attachments/IM007_HyperFiM_Temp_v1.0.litematic): MC 26.3, Size 22x10x7 blocks
+- [BV001_HyperFiM_Temp_v1.0.litematic](attachments/BV001_HyperFiM_Temp_v1.0.litematic): MC 26.3, Size 22x10x7 blocks
   - Temp my Boxes
