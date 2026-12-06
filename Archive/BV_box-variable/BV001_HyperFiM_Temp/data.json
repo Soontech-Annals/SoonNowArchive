@@ -53,11 +53,11 @@
   ],
   "attachments": [
     {
-      "id": "1579163917207343328",
-      "name": "BV001_HyperFiM_Temp_v1.0.litematic",
+      "id": "1579192490844496013",
+      "name": "BV001_HyperFiM_Temp_v1.0.1.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1579163917207343328/HyperFiM_Temp_v1.0.litematic?ex=6b16d681&is=6b158501&hm=95990f9b6b513ddf1975d5c85b2d5ba595577bd854bc8daa689d49e51dd1e6b7&",
-      "timestamp": 1796572417446,
+      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1579192490844496013/HyperFiM_Temp_v1.0.1.litematic?ex=6b16f11d&is=6b159f9d&hm=4668beaff06b891f851e56581e4d8cca82b3b23c1b9ba0eb17a26c5d555c4dfc&",
+      "timestamp": 1796579229858,
       "author": {
         "type": "discord-in-guild",
         "id": "1423911333883154452",
@@ -66,11 +66,11 @@
         "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/0c34824e1719bdf2faa106b74fa37560.webp"
       },
       "source": "MessageAttachment",
-      "description": "Temp my Boxes",
-      "size": 5427,
+      "description": "Temp my boxes",
+      "size": 5454,
       "canDownload": true,
-      "hash": "ce177ee6391943542dd6209c27cb10ea31d1e8ad61386b7155921f71e771d578",
-      "path": "attachments/BV001_HyperFiM_Temp_v1.0.litematic",
+      "hash": "dd5e34478c0d21e42aa0ef7e63ee290da0e24b6e26c5aa7b921f64a9868ccba2",
+      "path": "attachments/BV001_HyperFiM_Temp_v1.0.1.litematic",
       "litematic": {
         "size": "22x10x7",
         "version": "26.3"
@@ -169,9 +169,9 @@
       "1579174550128562189"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1579174539810840606",
-    "uploadMessageId": "1579174536023113799"
+    "uploadMessageId": "1579192850149671104"
   },
   "archivedAt": 1796573003808,
-  "updatedAt": 1796574948017,
+  "updatedAt": 1796579314534,
   "num_comments": 0
 }
