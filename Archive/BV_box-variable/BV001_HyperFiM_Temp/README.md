@@ -1,9 +1,9 @@
 # HyperFiM Temp
-<img alt="HyperFiM.png" src="images/HyperFiM.png?raw=1" height="300px">
+<img alt="Friendship.png" src="images/Friendship.png?raw=1" height="300px">
 
 **Authors:** *Dashie, JayRoi*
 
-**Tags:** *Broken*
+**Tags:** *Functional*
 
 **Original post:** [View on Discord](https://discord.com/channels/1325008017015701504/1579174539810840606)
 
@@ -36,5 +36,5 @@ Testing included a main-distribution waterstream run with millions of items; abo
 1.19+
 
 ## Resources
-- [BV001_HyperFiM_Temp_v1.0.2.litematic](attachments/BV001_HyperFiM_Temp_v1.0.2.litematic): MC 26.3, Size 22x10x7 blocks
-  - should be fixed now
+- [BV001_HyperFiM_Temp_v1.1.1.litematic](attachments/BV001_HyperFiM_Temp_v1.1.1.litematic): MC 26.3, Size 22x10x7 blocks
+  - Temp my boxes
