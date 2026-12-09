@@ -1,7 +1,7 @@
 # HyperFiM Temp
 <img alt="HyperFiM.png" src="images/HyperFiM.png?raw=1" height="300px">
 
-**Authors:** *Dashie*
+**Authors:** *Dashie, JayRoi*
 
 **Tags:** *Broken*
 

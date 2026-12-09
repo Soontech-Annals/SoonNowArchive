@@ -17,6 +17,13 @@
       "username": "dashie_47",
       "displayName": "Dashie",
       "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/ce161eeca80d2d53e85bd70f342d5528.webp"
+    },
+    {
+      "type": "discord-in-guild",
+      "id": "577991168369885223",
+      "username": "jayroi",
+      "displayName": "JayRoi",
+      "iconURL": "https://cdn.discordapp.com/avatars/577991168369885223/2775f84c1b6a1241468c6efdc8a320ce.webp"
     }
   ],
   "endorsers": [],
@@ -172,6 +179,6 @@
     "uploadMessageId": "1579328783469641828"
   },
   "archivedAt": 1796573003808,
-  "updatedAt": 1796688505735,
+  "updatedAt": 1796823640578,
   "num_comments": 0
 }
