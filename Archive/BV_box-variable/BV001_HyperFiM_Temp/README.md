@@ -36,5 +36,5 @@ Testing included a main-distribution waterstream run with millions of items; abo
 1.19+
 
 ## Resources
-- [BV001_HyperFiM_Temp_v1.1.1.litematic](attachments/BV001_HyperFiM_Temp_v1.1.1.litematic): MC 26.3, Size 22x10x7 blocks
-  - Temp my boxes
+- [BV001_HyperFIM_Temp_v1.2.litematic](attachments/BV001_HyperFIM_Temp_v1.2.litematic): MC 26.3, Size 22x10x7 blocks
+  - Updated Waterstreams & Optimized Timing

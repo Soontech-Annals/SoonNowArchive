@@ -15,6 +15,7 @@
       "type": "discord-external",
       "id": "1423911333883154452",
       "username": "dashie_47",
+      "displayName": "Dashie",
       "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/ce161eeca80d2d53e85bd70f342d5528.webp"
     },
     {
@@ -59,24 +60,24 @@
   ],
   "attachments": [
     {
-      "id": "1580242193539670127",
-      "name": "BV001_HyperFiM_Temp_v1.1.1.litematic",
+      "id": "1580808812703514755",
+      "name": "BV001_HyperFIM_Temp_v1.2.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1580242193539670127/HyperFiM_Temp_v1.1.1.litematic?ex=6b1ac2ba&is=6b19713a&hm=b68611fd3cef7ef199a93ea252c932fc9378ba86cf77d27c2255a311f77c37e9&",
-      "timestamp": 1796829498657,
+      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1580808812703514755/HyperFIM_Temp_v1.2.litematic?ex=6b1cd26e&is=6b1b80ee&hm=d7293219fee183dcafc9aff6cbf5bb328abbee13349f394af6ae0088776f3eb8&",
+      "timestamp": 1796964591079,
       "author": {
         "type": "discord-in-guild",
-        "id": "1423911333883154452",
-        "username": "dashie_47",
-        "displayName": "Dashie",
-        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/ce161eeca80d2d53e85bd70f342d5528.webp"
+        "id": "577991168369885223",
+        "username": "jayroi",
+        "displayName": "JayRoi",
+        "iconURL": "https://cdn.discordapp.com/avatars/577991168369885223/2775f84c1b6a1241468c6efdc8a320ce.webp"
       },
       "source": "MessageAttachment",
-      "description": "Temp my boxes",
-      "size": 5485,
+      "description": "Updated Waterstreams & Optimized Timing",
+      "size": 5268,
       "canDownload": true,
-      "hash": "9106efc79c2c845005cf80e77f3cda5b49b1acde28ee7f9bbffc2d298d27e252",
-      "path": "attachments/BV001_HyperFiM_Temp_v1.1.1.litematic",
+      "hash": "39ebbaf91dc8711e7f76834942b1f410b5c2cb3e905b8169773bdd082686f6b7",
+      "path": "attachments/BV001_HyperFIM_Temp_v1.2.litematic",
       "litematic": {
         "size": "22x10x7",
         "version": "26.3"
@@ -175,9 +176,9 @@
       "1579174550128562189"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1579174539810840606",
-    "uploadMessageId": "1580242986837737583"
+    "uploadMessageId": "1580809097861795933"
   },
   "archivedAt": 1796573003808,
-  "updatedAt": 1796863874484,
+  "updatedAt": 1796964658179,
   "num_comments": 0
 }
