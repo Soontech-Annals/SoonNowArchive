@@ -3,7 +3,7 @@
 
 **Authors:** *dashie_47, JayRoi*
 
-**Tags:** *Broken*
+**Tags:** *Functional*
 
 **Original post:** [View on Discord](https://discord.com/channels/1325008017015701504/1579174539810840606)
 
