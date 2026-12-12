@@ -1,7 +1,7 @@
 # HyperFiM Temp
 <img alt="Friendship.png" src="images/Friendship.png?raw=1" height="300px">
 
-**Authors:** *dashie_47, JayRoi*
+**Authors:** *Dashie, JayRoi*
 
 **Tags:** *Functional*
 
