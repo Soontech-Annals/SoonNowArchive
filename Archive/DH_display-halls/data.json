@@ -4,7 +4,7 @@
   "code": "DH",
   "category": "Archives",
   "description": "Display halls have box displays which automatically replaces empty boxes",
-  "currentCodeId": 6,
+  "currentCodeId": 7,
   "entries": [
     {
       "id": "1461465445465985144",
@@ -35,6 +35,11 @@
       "id": "1469548490794467543",
       "code": "DH006",
       "path": "DH006_Quad_Display_Slice_With_Slider_Top_Display"
+    },
+    {
+      "id": "1581414346414891019",
+      "code": "DH007",
+      "path": "DH007_Mini_Quad_Bulk_1.5_DC"
     }
   ]
 }

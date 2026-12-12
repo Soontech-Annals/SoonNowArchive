@@ -1,0 +1,138 @@
+{
+  "id": "1581414346414891019",
+  "name": "Mini Quad Bulk (1.5 DC)",
+  "code": "DH007",
+  "reservedCodes": [
+    "DH007"
+  ],
+  "pastPostThreadIds": [
+    "1581416070689063024"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "1423911333883154452",
+      "username": "dashie_47",
+      "displayName": "Dashie",
+      "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/b25a4f6574140a1f98e76c677cf5a034.webp"
+    }
+  ],
+  "endorsers": [],
+  "tags": [
+    {
+      "id": "1325141511205290066",
+      "name": "Functional"
+    }
+  ],
+  "images": [
+    {
+      "id": "1581414356221169805",
+      "name": "Quad_Bulk.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1581414346414891019/1581414356221169805/area_render.png?ex=6b1f0663&is=6b1db4e3&hm=e4cd70e0a501da8715d0b77721b5f6a86f9b7b3fb81dd005da618248bddfbee8&",
+      "timestamp": 1797108961443,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/b25a4f6574140a1f98e76c677cf5a034.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 69055,
+      "canDownload": true,
+      "width": 912,
+      "height": 1000,
+      "path": "images/Quad_Bulk.png",
+      "hash": "08fa05797f265284379f0ff65dcc37a31cbdb275b0cef66e364460d3738086b3",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1581414346414891019/1581414915799916664/1581414356221169805-quad_bulk.png?ex=6b1f06e9&is=6b1db569&hm=ec44d35ad02283f5402dc7d7676d12efae1eb310be7d2135922e4d2ed215367f&"
+    },
+    {
+      "id": "1581414359580676146",
+      "name": "Picture_of_the_UI_with_Shulker_Boxes.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1581414346414891019/1581414359580676146/2026-12-12_21.45.58.png?ex=6b1f0664&is=6b1db4e4&hm=5162969c92d434a4d530aa02b23a3b1f350c5fdf3dfb5c82b63120e07aee1c64&",
+      "timestamp": 1797108961443,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/b25a4f6574140a1f98e76c677cf5a034.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 159887,
+      "canDownload": true,
+      "width": 1200,
+      "height": 480,
+      "path": "images/Picture_of_the_UI_with_Shulker_Boxes.png",
+      "hash": "b426c12e988a8ffe9f52148c9cd6d88297545f9b9f3530f9a4ac99546a61b009",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1581414346414891019/1581414916068474880/1581414359580676146-picture_of_the_ui_with_shulker_boxes.png?ex=6b1f06e9&is=6b1db569&hm=c6d81b49c242d68c2e12ffc6d97af23171b2e2c6c2070a3b1582d74027f0a2c7&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1581414346708353136",
+      "name": "DH007_1.5_DC_Mini_Quad_Bulk.litematic",
+      "contentType": "unknown",
+      "url": "https://cdn.discordapp.com/attachments/1581414346414891019/1581414346708353136/Mini_Quad_Bulk.litematic?ex=6b1f0661&is=6b1db4e1&hm=48f969bf2ab4f851d4ff5b6f51c0f959e8d9113cce36967579c08965f980994b&",
+      "timestamp": 1797108961443,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/b25a4f6574140a1f98e76c677cf5a034.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "Display my Boxes",
+      "size": 2430,
+      "canDownload": true,
+      "hash": "bc28f13c8a8a7bef333919efa0c056c6df3e863b03fcb4e5f22a04002facbcb7",
+      "path": "attachments/DH007_1.5_DC_Mini_Quad_Bulk.litematic",
+      "litematic": {
+        "size": "19x21x2",
+        "version": "26.3"
+      }
+    }
+  ],
+  "records": {
+    "description": "A passive read quad bulk device that communicates with Main Storage when an item in your hall needs restocking.",
+    "features": [
+      "Pretty small: 21×19; widening it to a 3-wide platform makes it a 21×21 square.",
+      "Up to 7-bit binary code output.",
+      "Fast dropper lines on the top and bottom.",
+      "1.5 DC; the readout uses inaccessible inventories, so players cannot accidentally trigger and interfere with restocking, meaning it's a very safe to use Quad Bulk."
+    ],
+    "considerations": [
+      "0 hopperlocking, if that is a concern.",
+      "Bottom streams use 0 ice. Water can be extended every 6 blocks to make them decently fast."
+    ],
+    "instructions": [
+      "Doesn't Include a front end so you will have to make that yourself, although I left explanation signs for you to understand it, I can show you how to extend the streams and lines if you require help."
+    ],
+    "notes": "Bottom Display is a rewire of Datnerds by me.",
+    "compatibility": "1.19+"
+  },
+  "styles": {
+    "instructions": {
+      "isOrdered": false
+    }
+  },
+  "references": [],
+  "author_references": [],
+  "post": {
+    "threadId": "1581416070689063024",
+    "forumId": "1325016247515086928",
+    "continuingMessageIds": [
+      "1581416084160909544"
+    ],
+    "threadURL": "https://discord.com/channels/1325008017015701504/1581416070689063024",
+    "uploadMessageId": "1581416066368671774"
+  },
+  "archivedAt": 1797109369813,
+  "updatedAt": 1797109369813,
+  "num_comments": 0
+}
