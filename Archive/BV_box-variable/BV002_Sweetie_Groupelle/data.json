@@ -51,11 +51,11 @@
   ],
   "attachments": [
     {
-      "id": "1581572397109354556",
-      "name": "BV002_Sweetie_Groupelle_v1.0.litematic",
+      "id": "1581597640745943070",
+      "name": "BV002_Sweetie_Groupelle_v1.0.1.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1581571992266735646/1581572397109354556/Sweetie_Groupelle_v1.0.litematic?ex=6b1f9993&is=6b1e4813&hm=2dcd21f7c3d51bacf1c928689fcfae9e6f91103c674ec48b1a9eaf92b7f418bc&",
-      "timestamp": 1797146643744,
+      "url": "https://cdn.discordapp.com/attachments/1581571992266735646/1581597640745943070/Sweetie_Groupelle_v1.0.1.litematic?ex=6b1fb116&is=6b1e5f96&hm=ef53dab9f3eb708e4e3d66e97907f31216d439d4cb89fb58572d02e314581b0a&",
+      "timestamp": 1797152662299,
       "author": {
         "type": "discord-in-guild",
         "id": "1423911333883154452",
@@ -64,11 +64,11 @@
         "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/79efdd724da3f5cbd6bc155bb0b76ee7.webp"
       },
       "source": "MessageAttachment",
-      "description": "Group my Boxes",
-      "size": 2599,
+      "description": "Fixed water stream",
+      "size": 2610,
       "canDownload": true,
-      "hash": "66cdec015ac09a1cd6d2c96e456cda6168fa84f86ede393d82528ede17c4adf5",
-      "path": "attachments/BV002_Sweetie_Groupelle_v1.0.litematic",
+      "hash": "8962358400176044c09a8d893cd19812dfc29dd904906fa5965ada28dc3efbbb",
+      "path": "attachments/BV002_Sweetie_Groupelle_v1.0.1.litematic",
       "litematic": {
         "size": "10x12x5",
         "version": "26.3"
@@ -103,9 +103,9 @@
       "1581573677324046437"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1581573666670387261",
-    "uploadMessageId": "1581573664753852508"
+    "uploadMessageId": "1581597825345519738"
   },
   "archivedAt": 1797146944706,
-  "updatedAt": 1797146944706,
+  "updatedAt": 1797152704393,
   "num_comments": 0
 }

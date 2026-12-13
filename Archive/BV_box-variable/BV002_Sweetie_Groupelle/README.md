@@ -24,5 +24,5 @@ A device that reliably groups boxes containing the same item type into batches. 
 1.19+, might be lower
 
 ## Resources
-- [BV002_Sweetie_Groupelle_v1.0.litematic](attachments/BV002_Sweetie_Groupelle_v1.0.litematic): MC 26.3, Size 10x12x5 blocks
-  - Group my Boxes
+- [BV002_Sweetie_Groupelle_v1.0.1.litematic](attachments/BV002_Sweetie_Groupelle_v1.0.1.litematic): MC 26.3, Size 10x12x5 blocks
+  - Fixed water stream
