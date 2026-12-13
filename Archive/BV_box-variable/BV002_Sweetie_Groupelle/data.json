@@ -1,0 +1,111 @@
+{
+  "id": "1581571992266735646",
+  "name": "Sweetie Groupelle",
+  "code": "BV002",
+  "reservedCodes": [
+    "BV002"
+  ],
+  "pastPostThreadIds": [
+    "1581573666670387261"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "1423911333883154452",
+      "username": "dashie_47",
+      "displayName": "Dashie",
+      "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/79efdd724da3f5cbd6bc155bb0b76ee7.webp"
+    }
+  ],
+  "endorsers": [],
+  "tags": [
+    {
+      "id": "1325169079480225854",
+      "name": "Functional"
+    }
+  ],
+  "images": [
+    {
+      "id": "1581571992505819246",
+      "name": "Sweetie_Groupelle.png",
+      "contentType": "image/webp",
+      "url": "https://cdn.discordapp.com/attachments/1581571992266735646/1581571992505819246/image.png?ex=6b1f9933&is=6b1e47b3&hm=7b097292b35c4a077e8b5a8d73b566023a083131682e4af55c17ab1fdb9c6d80&",
+      "timestamp": 1797146547143,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/79efdd724da3f5cbd6bc155bb0b76ee7.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "Group my Boxes",
+      "size": 133502,
+      "canDownload": true,
+      "width": 649,
+      "height": 1000,
+      "path": "images/Sweetie_Groupelle.png",
+      "hash": "61e90596c30f347ec8c70bf7953a1307ec9cb03f2406853140159fef2601a203",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1581571992266735646/1581572740991950858/1581571992505819246-sweetie_groupelle.png?ex=6b1f99e5&is=6b1e4865&hm=888217436ee99c448c81d0425ffde99a6e683285ada211155f288284a8a2ecca&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1581572397109354556",
+      "name": "BV002_Sweetie_Groupelle_v1.0.litematic",
+      "contentType": "unknown",
+      "url": "https://cdn.discordapp.com/attachments/1581571992266735646/1581572397109354556/Sweetie_Groupelle_v1.0.litematic?ex=6b1f9993&is=6b1e4813&hm=2dcd21f7c3d51bacf1c928689fcfae9e6f91103c674ec48b1a9eaf92b7f418bc&",
+      "timestamp": 1797146643744,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "Dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/79efdd724da3f5cbd6bc155bb0b76ee7.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "Group my Boxes",
+      "size": 2599,
+      "canDownload": true,
+      "hash": "66cdec015ac09a1cd6d2c96e456cda6168fa84f86ede393d82528ede17c4adf5",
+      "path": "attachments/BV002_Sweetie_Groupelle_v1.0.litematic",
+      "litematic": {
+        "size": "10x12x5",
+        "version": "26.3"
+      }
+    }
+  ],
+  "records": {
+    "description": "A device that reliably groups boxes containing the same item type into batches. Rejected boxes are returned to a silo for later use.",
+    "features": [
+      "8GT CUD Grouper (Filter itemless)",
+      "Detects overflow and sends an active Pause pulse to the input, will only reset the Overflow signal latch until the group is finished to make sure it is empty enough.",
+      "The silo provides 5 DC worth of buffer.",
+      "If overflow cannot be controlled, a trapdoor opens to release boxes and avoid despawns.",
+      "Small (4x7x11)."
+    ],
+    "considerations": [
+      "Awaiting boxes are held in item form. Recommended only for bulk input; if the device is spammed very quickly, grouping will be slow."
+    ],
+    "instructions": [
+      "Put boxes in it, groups, use the group for whatever processing you need such as a remote bulk input."
+    ],
+    "notes": "- BE CAREFUL WITH THE CUD",
+    "compatibility": "1.19+, might be lower"
+  },
+  "styles": {},
+  "references": [],
+  "author_references": [],
+  "post": {
+    "threadId": "1581573666670387261",
+    "forumId": "1325016775049351241",
+    "continuingMessageIds": [
+      "1581573677324046437"
+    ],
+    "threadURL": "https://discord.com/channels/1325008017015701504/1581573666670387261",
+    "uploadMessageId": "1581573664753852508"
+  },
+  "archivedAt": 1797146944706,
+  "updatedAt": 1797146944706,
+  "num_comments": 0
+}
