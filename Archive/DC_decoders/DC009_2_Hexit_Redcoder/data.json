@@ -1,0 +1,106 @@
+{
+  "id": "1581826924613730435",
+  "name": "2 Hexit Redcoder",
+  "code": "DC009",
+  "reservedCodes": [
+    "DC009"
+  ],
+  "pastPostThreadIds": [
+    "1581828768962584637"
+  ],
+  "authors": [
+    {
+      "type": "discord-in-guild",
+      "id": "727730797049806898",
+      "username": "sskyzy",
+      "displayName": "skyzy",
+      "iconURL": "https://cdn.discordapp.com/avatars/727730797049806898/00d0b08b860ed57fbd2c228943b0de07.webp"
+    }
+  ],
+  "endorsers": [],
+  "tags": [
+    {
+      "id": "1325019270521819156",
+      "name": "Functional"
+    }
+  ],
+  "images": [
+    {
+      "id": "1581827595685724271",
+      "name": "skyzyredcoder.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1581826924613730435/1581827595685724271/area_render_170_.png?ex=6b20873f&is=6b1f35bf&hm=70d2f931bbde0ef903b669773e6dd700c875e330755af8cffd233c3ddf169070&",
+      "timestamp": 1797207487848,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "727730797049806898",
+        "username": "sskyzy",
+        "displayName": "skyzy",
+        "iconURL": "https://cdn.discordapp.com/avatars/727730797049806898/00d0b08b860ed57fbd2c228943b0de07.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 182511,
+      "canDownload": true,
+      "width": 823,
+      "height": 1200,
+      "path": "images/skyzyredcoder.png",
+      "hash": "8b42fbfab2fff993bb338b56e973c99c96306a5e017ef00eabca152efd44e5dc",
+      "processedUrl": "https://cdn.discordapp.com/attachments/1581826924613730435/1581827710668242954/1581827595685724271-skyzyredcoder.png?ex=6b20875b&is=6b1f35db&hm=9b00733ad601645f0f82c94fe8bcc5ab05a6352ecc68c529cf78ed6b1ed12eb8&"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1581826924790161689",
+      "name": "DC009_Very_Small_2_Hexit_Redcoder.litematic",
+      "contentType": "unknown",
+      "url": "https://cdn.discordapp.com/attachments/1581826924613730435/1581826924790161689/Very_Small_2_Hexit_Redcoder.litematic?ex=6b20869f&is=6b1f351f&hm=9cef95d81ac6e28f4fd95390b1caede50926be9cc55f1b03109142aa38d1237b&",
+      "timestamp": 1797207327751,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "727730797049806898",
+        "username": "sskyzy",
+        "displayName": "skyzy",
+        "iconURL": "https://cdn.discordapp.com/avatars/727730797049806898/00d0b08b860ed57fbd2c228943b0de07.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 2340,
+      "canDownload": true,
+      "hash": "b15f39614c2676997fcadcd86709a38c37209309654c82291d4b96ee37414f7a",
+      "path": "attachments/DC009_Very_Small_2_Hexit_Redcoder.litematic",
+      "litematic": {
+        "size": "9x5x86",
+        "version": "1.20.1"
+      }
+    }
+  ],
+  "records": {
+    "description": "Very small 2 hexit redcoder",
+    "features": [
+      "Decodes directly from 8gt serial. Hexit 1 selects the segment of the decoder, hexit 2 selects the slice.",
+      "Tiny (4x3)"
+    ],
+    "negatives": "- Does not handle zero code for hexit 1, so only has a range of 240 values (10 to FF)."
+  },
+  "styles": {
+    "negatives": {
+      "depth": 2,
+      "headerText": "Negatives"
+    }
+  },
+  "references": [],
+  "author_references": [],
+  "post": {
+    "threadId": "1581828768962584637",
+    "forumId": "1325018609788911719",
+    "continuingMessageIds": [
+      "1581828778911334573"
+    ],
+    "threadURL": "https://discord.com/channels/1325008017015701504/1581828768962584637",
+    "uploadMessageId": "1581828766404055100"
+  },
+  "archivedAt": 1797207765352,
+  "updatedAt": 1797207765352,
+  "num_comments": 0
+}

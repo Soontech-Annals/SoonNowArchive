@@ -4,7 +4,7 @@
   "code": "DC",
   "category": "Archives",
   "description": "Decoders take a redstone code and maps it to a slice (code to one-hot)",
-  "currentCodeId": 8,
+  "currentCodeId": 9,
   "entries": [
     {
       "id": "1446387683101380650",
@@ -45,6 +45,11 @@
       "id": "1516031294482550784",
       "code": "DC008",
       "path": "DC008_2w_smol_crain_decoder_head"
+    },
+    {
+      "id": "1581826924613730435",
+      "code": "DC009",
+      "path": "DC009_2_Hexit_Redcoder"
     }
   ]
 }
