@@ -1,7 +1,7 @@
 # Sweetie Groupelle
 <img alt="Sweetie_Groupelle.png" src="images/Sweetie_Groupelle.png?raw=1" height="300px">
 
-**Authors:** *dashie_47*
+**Authors:** *dashie*
 
 **Tags:** *Functional*
 

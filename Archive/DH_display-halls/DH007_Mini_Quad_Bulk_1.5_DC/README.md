@@ -1,7 +1,7 @@
 # Mini Quad Bulk (1.5 DC)
 <img alt="Quad_Bulk.png" src="images/Quad_Bulk.png?raw=1" height="300px">
 
-**Authors:** *dashie_47*
+**Authors:** *dashie*
 
 **Tags:** *Functional*
 

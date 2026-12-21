@@ -1,7 +1,7 @@
 # Quad Display Slice With Slider Top Display
 <img alt="slice2.png" src="images/slice2.png?raw=1" height="300px">
 
-**Authors:** *dashie_47, JayRoi*
+**Authors:** *dashie, JayRoi*
 
 **Tags:** *Functional, Collectionful*
 
