@@ -24,9 +24,10 @@
       "iconURL": "https://cdn.discordapp.com/avatars/458048759247536128/546bf5b9538dc86c57fb0cbefb98b9af.webp"
     },
     {
-      "type": "discord-external",
+      "type": "discord-in-guild",
       "id": "528559320086872064",
       "username": "hampter42_",
+      "displayName": "hampter",
       "iconURL": "https://cdn.discordapp.com/avatars/528559320086872064/83e4a5181f4b2cbfe68b3fdc14b6aeef.webp"
     }
   ],

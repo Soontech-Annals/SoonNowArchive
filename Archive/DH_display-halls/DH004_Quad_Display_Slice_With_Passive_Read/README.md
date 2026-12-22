@@ -1,7 +1,7 @@
 # Quad Display Slice With Passive Read
 <img alt="slice.png" src="images/slice.png?raw=1" height="300px">
 
-**Authors:** *Obi81, 51mayday, hampter42_*
+**Authors:** *Obi81, 51mayday, hampter*
 
 **Tags:** *Functional, Collectionful*
 

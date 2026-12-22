@@ -1,7 +1,7 @@
 # Parallelized Quad Display Slice With Passive Read
 <img alt="QuadBulk_V5_3.png" src="images/QuadBulk_V5_3.png?raw=1" height="300px">
 
-**Authors:** *51mayday, Obi81, hampter42_*
+**Authors:** *51mayday, Obi81, hampter*
 
 **Tags:** *Functional, Collectionful*
 
