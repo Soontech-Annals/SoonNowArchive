@@ -27,4 +27,5 @@ Tested for millions of ticks in all directions and mirrored; also tested with th
 Tested in 26.3
 
 ## Resources
-- [SG004_Maud_Splitter_1.0.litematic](attachments/SG004_Maud_Splitter_1.0.litematic): MC 26.3, Size 21x11x6 blocks
+- [SG004_MAUD_Splitter_v1.1.litematic](attachments/SG004_MAUD_Splitter_v1.1.litematic): MC 26.3, Size 21x11x6 blocks
+  - Fixed an issue with the locking making it so that it cannot dispense a shulker box properly for the first slice

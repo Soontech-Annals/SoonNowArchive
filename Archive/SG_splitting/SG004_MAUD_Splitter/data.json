@@ -58,24 +58,24 @@
   ],
   "attachments": [
     {
-      "id": "1573174366374727760",
-      "name": "SG004_Maud_Splitter_1.0.litematic",
+      "id": "1585668723774066808",
+      "name": "SG004_MAUD_Splitter_v1.1.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1573174366265417850/1573174366374727760/Maud_Splitter_1.0.litematic?ex=6b010c4d&is=6affbacd&hm=c93134a17210ca8f3954bd13fade585017f1e006ddc01f2cf7154a3a4880edf1&",
-      "timestamp": 1795144397084,
+      "url": "https://cdn.discordapp.com/attachments/1573174366265417850/1585668723774066808/MAUD_Splitter_v1.1.litematic?ex=6b2e8094&is=6b2d2f14&hm=658ef464a7f105314c1578ef9f93488996fd3b33dcff704b8ed8a0de8142de43&",
+      "timestamp": 1798123284038,
       "author": {
         "type": "discord-in-guild",
-        "id": "577991168369885223",
-        "username": "jayroi",
-        "displayName": "JayRoi",
-        "iconURL": "https://cdn.discordapp.com/avatars/577991168369885223/2775f84c1b6a1241468c6efdc8a320ce.webp"
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/52e53db4485aa842183b9883ccd132f2.webp"
       },
       "source": "MessageAttachment",
-      "description": "",
-      "size": 4884,
+      "description": "Fixed an issue with the locking making it so that it cannot dispense a shulker box properly for the first slice",
+      "size": 5248,
       "canDownload": true,
-      "hash": "60166592773fe77e77cfa44730de32b742eb3ccaeaef9d27dd3dcf142f663baa",
-      "path": "attachments/SG004_Maud_Splitter_1.0.litematic",
+      "hash": "969e933330c8942eb8c7c3f7328814e40e60e197a18ff5a33728491fefb0136c",
+      "path": "attachments/SG004_MAUD_Splitter_v1.1.litematic",
       "litematic": {
         "size": "21x11x6",
         "version": "26.3"
@@ -115,12 +115,13 @@
     "threadId": "1573176255677730877",
     "forumId": "1325016579687059478",
     "continuingMessageIds": [
-      "1573176266222207070"
+      "1585669029794684939",
+      "1585669030562242712"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1573176255677730877",
-    "uploadMessageId": "1573176252741849182"
+    "uploadMessageId": "1585669021540548669"
   },
   "archivedAt": 1795144846234,
-  "updatedAt": 1795144846234,
+  "updatedAt": 1798123353651,
   "num_comments": 0
 }
