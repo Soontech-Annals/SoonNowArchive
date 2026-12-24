@@ -60,24 +60,24 @@
   ],
   "attachments": [
     {
-      "id": "1580808812703514755",
-      "name": "BV001_HyperFIM_Temp_v1.2.litematic",
+      "id": "1585673785267462165",
+      "name": "BV001_HFiM_Temp_v1.2.1.litematic",
       "contentType": "unknown",
-      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1580808812703514755/HyperFIM_Temp_v1.2.litematic?ex=6b1cd26e&is=6b1b80ee&hm=d7293219fee183dcafc9aff6cbf5bb328abbee13349f394af6ae0088776f3eb8&",
-      "timestamp": 1796964591079,
+      "url": "https://cdn.discordapp.com/attachments/1579163119568158821/1585673785267462165/HFiM_Temp_v1.2.1.litematic?ex=6b2e854a&is=6b2d33ca&hm=c6de9bfccc3423c16a775ee586f3a93c96c7a0bdaa68b361e46467891b6553de&",
+      "timestamp": 1798124490887,
       "author": {
         "type": "discord-in-guild",
-        "id": "577991168369885223",
-        "username": "jayroi",
-        "displayName": "JayRoi",
-        "iconURL": "https://cdn.discordapp.com/avatars/577991168369885223/2775f84c1b6a1241468c6efdc8a320ce.webp"
+        "id": "1423911333883154452",
+        "username": "dashie_47",
+        "displayName": "dashie",
+        "iconURL": "https://cdn.discordapp.com/avatars/1423911333883154452/52e53db4485aa842183b9883ccd132f2.webp"
       },
       "source": "MessageAttachment",
-      "description": "Updated Waterstreams & Optimized Timing",
-      "size": 5268,
+      "description": "Temp my Boxes",
+      "size": 5256,
       "canDownload": true,
-      "hash": "39ebbaf91dc8711e7f76834942b1f410b5c2cb3e905b8169773bdd082686f6b7",
-      "path": "attachments/BV001_HyperFIM_Temp_v1.2.litematic",
+      "hash": "bc0cbbf4bc7c236784696203bdaf33a8a79f85ed98ad03565004813c29905aa6",
+      "path": "attachments/BV001_HFiM_Temp_v1.2.1.litematic",
       "litematic": {
         "size": "22x10x7",
         "version": "26.3"
@@ -176,9 +176,9 @@
       "1579174550128562189"
     ],
     "threadURL": "https://discord.com/channels/1325008017015701504/1579174539810840606",
-    "uploadMessageId": "1580809097861795933"
+    "uploadMessageId": "1585674018885738636"
   },
   "archivedAt": 1796573003808,
-  "updatedAt": 1796964833859,
+  "updatedAt": 1798124545219,
   "num_comments": 0
 }
