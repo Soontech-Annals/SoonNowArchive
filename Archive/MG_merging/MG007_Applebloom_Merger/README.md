@@ -1,7 +1,7 @@
 # Applebloom Merger
 <img alt="image.png" src="images/image.png?raw=1" height="300px">
 
-**Authors:** *dashie*
+**Authors:** *dashie47*
 
 **Tags:** *Untested*
 
